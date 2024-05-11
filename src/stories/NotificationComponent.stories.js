@@ -1,4 +1,5 @@
 import React from 'react';
+import { BrowserRouter as Router } from 'react-router-dom';
 import Notification from '../components/Notification/Notification';
 
 //👇 This default export determines where your story goes in the story list
@@ -15,9 +16,10 @@ export default {
 
 
 //exporting with args for the component
-const Template = (args) => <Notification {...args} />;
-export const Primary = Template.bind({});
-Primary.args = {
+const Template = (args) => <Router><Notification {...args} /></Router>;
+;
+export const notifications = Template.bind({});
+notifications.args = {
     primary: true,
     label: 'Button',
 };
